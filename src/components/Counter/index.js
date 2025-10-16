@@ -1,5 +1,4 @@
 import {Component} from 'react'
-
 import './index.css'
 
 class Counter extends Component {
@@ -18,13 +17,18 @@ class Counter extends Component {
 
     return (
       <div className="app-container">
-        <h1 className="count">Count {count}</h1>
-        <button className="button" onClick={this.onIncrement} type="button">
-          Increase
-        </button>
-        <button className="button" onClick={this.onDecrement} type="button">
-          Decrease
-        </button>
+        <div className="counter-card">
+          <h1 className="title">Smart Counter</h1>
+          <p className="count-display">{count}</p>
+          <div className="button-group">
+            <button className="button decrement" onClick={this.onDecrement} type="button">
+              −
+            </button>
+            <button className="button increment" onClick={this.onIncrement} type="button">
+              +
+            </button>
+          </div>
+        </div>
       </div>
     )
   }
